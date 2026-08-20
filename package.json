@@ -1,0 +1,45 @@
+{
+  "name": "openclaw-belvedir",
+  "version": "0.1.0",
+  "description": "Send OpenClaw traces and conversations to Belvedir. Zero dependencies.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Belvedir/openclaw-belvedir"
+  },
+  "homepage": "https://platform.belvedir.ai",
+  "license": "Apache-2.0",
+  "type": "module",
+  "files": [
+    "index.js",
+    "src",
+    "tests",
+    "openclaw.plugin.json",
+    "README.md",
+    "SECURITY.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node tests/test-offline.js"
+  },
+  "peerDependencies": {
+    "openclaw": ">=2026.7.1"
+  },
+  "peerDependenciesMeta": {
+    "openclaw": {
+      "optional": true
+    }
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.js"
+    ],
+    "install": {
+      "npmSpec": "openclaw-belvedir",
+      "defaultChoice": "npm",
+      "minHostVersion": ">=2026.7.1"
+    },
+    "compat": {
+      "pluginApi": ">=2026.7.1"
+    }
+  }
+}

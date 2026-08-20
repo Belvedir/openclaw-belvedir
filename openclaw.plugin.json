@@ -1,0 +1,34 @@
+{
+  "id": "belvedir",
+  "name": "Belvedir",
+  "description": "Send OpenClaw traces and conversations to Belvedir",
+  "activation": {
+    "onStartup": true
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "apiKey": {
+        "type": "string",
+        "description": "Belvedir project API key (bv_live_...). BELVEDIR_API_KEY overrides."
+      },
+      "endpoint": {
+        "type": "string",
+        "description": "Ingest endpoint. Default https://platform.belvedir.ai/api/v1/traces; BELVEDIR_ENDPOINT overrides."
+      },
+      "privacyMode": {
+        "type": "boolean",
+        "description": "Strip prompt/response/tool content; keep models, usage, and structure. Default false."
+      },
+      "captureSender": {
+        "type": "boolean",
+        "description": "Stamp the channel sender id as user.id. Default false."
+      },
+      "debug": {
+        "type": "boolean",
+        "description": "Log each export. Default false."
+      }
+    }
+  }
+}
